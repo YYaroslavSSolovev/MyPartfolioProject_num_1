@@ -49,8 +49,14 @@
 ### Что видит пользователь при входе
 ![Главное окно](screenshots/01_start_menu.jpg)
 
+### Создание заявки
+![Заявка](screenshots/02_application_steps.jpg)
+
 ### Уведомление администратору с inline-кнопками
 ![Уведомление](screenshots/03_admin_notification.jpg)
+
+### Одобрение заявки пользователя
+![Одобрение](screenshots/04_user_accepted.jpg)
 
 ### Админ-панель
 ![Админка](screenshots/05_admin_panel.jpg)
@@ -58,9 +64,6 @@
 
 ### Заявки пользователя
 ![Заявки](screenshots/06_my_applications.jpg)
-
-### Создание заявки
-![Заявка](screenshots/application_steps.jpg)
 
 ---
 
