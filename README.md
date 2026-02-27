@@ -47,20 +47,20 @@
 ## 📸 Скриншоты полной версии
 
 ### Что видит пользователь при входе
-![Главное окно](screenshots/start_menu.jpg)
+![Главное окно](screenshots/01_start_menu.jpg)
 
 ### Уведомление администратору с inline-кнопками
-![Уведомление](screenshots/admin_notification.jpg)
+![Уведомление](screenshots/03_admin_notification.jpg)
 
 ### Админ-панель
-![Админка](screenshots/admin_panel.jpg)
+![Админка](screenshots/05_admin_panel.jpg)
 
 
-### Экспорт в Excel
-![Excel](screenshots/excel_file.jpg)
+### Заявки пользователя
+![Заявки](screenshots/06_my_applications.jpg)
 
 ### Создание заявки
-![Заявка](screenshots/application_process.jpg)
+![Заявка](screenshots/application_steps.jpg)
 
 ---
 
