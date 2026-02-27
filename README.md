@@ -1,2 +1,104 @@
-# MyPartfolioProject_num_1
-This repository contains a fully functional Telegram bot and its operating principles!
+# 🤖 Telegram-бот для приёма заявок (DEMO)
+
+> ⚠️ **Это демонстрационная версия для портфолио**
+> Ключевые функции вырезаны. Полная версия доступна по запросу.
+
+[![Python](https://img.shields.io/badge/Python-3.11+-blue.svg)](https://python.org)
+[![aiogram](https://img.shields.io/badge/aiogram-3.15-blue.svg)](https://docs.aiogram.dev/)
+[![License](https://img.shields.io/badge/License-Proprietary-red.svg)](LICENSE)
+
+---
+
+## 🎯 О проекте
+
+Профессиональный Telegram-бот для автоматизации приёма заявок от клиентов с панелью администратора и детальной аналитикой.
+
+**Разработан для:** сервисных центров, клининговых компаний, автосервисов, юридических консультаций и любого бизнеса, принимающего заявки.
+
+---
+
+## ⚠️ Демо-версия
+
+Это **урезанная версия** для демонстрации навыков программирования.
+
+### ✅ Доступно в демо:
+- Базовый функционал создания заявок (FSM)
+- Сохранение в SQLite
+- Просмотр своих заявок
+- Информация о компании
+- Валидация данных
+
+### 🔒 Вырезано из демо (есть в полной версии):
+
+| Функция | Демо | Полная |
+|---------|------|--------|
+| **Админ-панель** | ❌ | ✅ |
+| **Проверка прав (фильтры)** | ❌ | ✅ |
+| **Уведомления админу** | ❌ | ✅ |
+| **Inline-кнопки принять/отклонить** | ❌ | ✅ |
+| **Детальная статистика** | ❌ | ✅ (7+ метрик) |
+| **Экспорт в Excel** | ❌ | ✅ |
+| **Автоуведомления пользователю** | ❌ | ✅ |
+| **Категории заявок** | ❌ | ✅ |
+| **Продвинутая валидация** | ❌ | ✅ (regex) |
+
+---
+
+## 📸 Скриншоты полной версии
+
+### Что видит пользователь при входе
+![Главное окно](screenshots/start_menu.jpg)
+
+### Уведомление администратору с inline-кнопками
+![Уведомление](screenshots/admin_notification.jpg)
+
+### Админ-панель
+![Админка](screenshots/admin_panel.jpg)
+
+
+### Экспорт в Excel
+![Excel](screenshots/excel_file.jpg)
+
+### Создание заявки
+![Заявка](screenshots/application_process.jpg)
+
+---
+
+## 🛠 Технологии
+
+- **Python 3.11+** — современный асинхронный код
+- **aiogram 3.15** — актуальная версия фреймворка
+- **SQLite** (aiosqlite) — асинхронная работа с БД
+- **openpyxl** — генерация Excel *(только в полной версии)*
+- **FSM** — машина состояний для многошаговых форм
+- **Filters** — кастомные фильтры для проверки прав
+
+---
+
+## 🚀 Быстрый старт (демо)
+
+### 1. Клонируйте репозиторий
+
+```bash
+git clone https://github.com/your_username/telegram-bot-demo.git
+cd telegram-bot-demo
+
+### 2. Установите зависимости
+
+python -m venv venv
+source venv/bin/activate  # Linux/Mac
+# venv\Scripts\activate   # Windows
+
+pip install -r requirements.txt
+
+### 3. Настройте .env
+
+cp .env.example .env
+nano .env
+
+BOT_TOKEN=your_token_from_botfather
+ADMIN_ID=your_telegram_id
+
+### 4. Запустите бота
+
+python bot.py
