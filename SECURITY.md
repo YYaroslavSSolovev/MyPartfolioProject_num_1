@@ -29,7 +29,7 @@
 
 Если нашли проблему безопасности:
 
-📧 **Email:** syarmaster@example.com
+📧 **Email:** syarmaster@gmail.com
 
 **Не создавайте публичные issues для уязвимостей!**
 
