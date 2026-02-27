@@ -47,7 +47,7 @@
 - Шифрование
 - И многое другое
 
-Контакт: your.email@example.com
+Контакт: syarmaster@gmail.comm
 
 ---
 
